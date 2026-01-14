@@ -16,12 +16,12 @@ This implementation transitions networking functionality from TCP to UDP and int
 
 ## Implemented Components
 
-### Socket Layer (`src/sans_socket.c`)
+### Socket Layer (`sans_socket.c`)
 - `sans_connect`
 - `sans_accept`
 - `sans_disconnect`
 
-### Transport Layer (`src/sans_transport.c`)
+### Transport Layer (`sans_transport.c`)
 - `sans_send_pkt`
 - `sans_recv_pkt`
 
